@@ -3,8 +3,8 @@
 params ["_unit"];
 
 if (isNull _unit || !local _unit) exitWith {};
-if (getText (configOf _unit >> "simulation") == "UAVPilot") exitWith {};
-if ("InvisibleUniform_lxws" in typeOf _unit) exitWith {};
+if (getText (configOf _unit >> "simulation") == "UAVPilot") exitWith {_unit setSpeaker "ACE_NoVoice";};
+if ("InvisibleUniform_lxws" in typeOf _unit) exitWith {_unit setSpeaker "ACE_NoVoice";};
 
 
 // condition - Needs to return bool

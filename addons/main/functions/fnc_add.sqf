@@ -11,7 +11,7 @@ if (_unit == player) then {
 	player setVariable ["UVO_allowDeathShouts", false, true];
 };
 if (AET_UVO_DISABLE_VANILLA_SPEAKER && {_unit != player}) then {
-	_unit setSpeaker "NoVoice";
+	_unit setSpeaker "ACE_NoVoice";
 };
 
 [QGVAR(added),[_unit,_voice]] call CBA_fnc_globalEvent;

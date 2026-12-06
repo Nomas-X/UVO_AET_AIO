@@ -13,7 +13,7 @@ class CfgPatches
 		author="Simplex Team";
 		url="";
 		version=20.700001;
-		versionStr="2.0.7.000000";
+		versionStr="2.0.8.000000";
 		versionAr[]={2,0,7,0};
 	};
 	class UAS
@@ -28,7 +28,7 @@ class CfgPatches
 		};
 		author="Simplex Team";
 		version=20.700001;
-		versionStr="2.0.7.000000";
+		versionStr="2.0.8.000000";
 		versionAr[]={2,0,7,0};
 	};
 };
